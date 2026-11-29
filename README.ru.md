@@ -26,7 +26,7 @@ Android 8.0+ · в продакшене с сентября 2025 года · к�
 
 ## Демо
 
-https://github.com/user-attachments/assets/b4554481-8311-49c1-bffa-8ab260c455e8
+https://github.com/user-attachments/assets/5d3dff25-f3ae-4c64-9ef0-6dfd45b71710
 
 ## Скриншоты
 
