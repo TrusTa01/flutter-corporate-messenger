@@ -26,7 +26,7 @@ Android 8.0+ · in production since September 2025 · private code
 
 ## Demo
 
-https://github.com/user-attachments/assets/5485c6e5-fabb-4a9a-b805-bd392f9d1882
+https://github.com/user-attachments/assets/58685bb7-9a8a-4c8c-98a0-1144ebde924b
 
 ## Screenshots
 
