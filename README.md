@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/1f305897-d55f-40d9-9630-e7960b8edabd
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| <img src="screenshots/chat-list.png" width="200" alt="Chat list"/> | <img src="screenshots/chat-voice-calls.png" width="200" alt="Chat"/> | <img src="screenshots/chat-dark.png" width="200" alt="Chat in dark theme"/> | <img src="screenshots/admin-users.png" width="200" alt="User administration"/> |
+| <img src="screenshots/en/chat-list.png" width="200" alt="Chat list"/> | <img src="screenshots/en/chat-voice-calls.png" width="200" alt="Chat"/> | <img src="screenshots/en/chat-dark.png" width="200" alt="Chat in dark theme"/> | <img src="screenshots/en/admin-users.png" width="200" alt="User administration"/> |
 | Chat list with search | Chat | Dark theme | User administration |
 
 ## At a glance
